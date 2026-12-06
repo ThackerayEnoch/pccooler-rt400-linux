@@ -174,7 +174,7 @@ sudo systemctl restart pccooler.service
 systemctl is-enabled pccooler.service
 ```
 
-Expected output: `enabled`
+Expected output: `enabled`.
 
 ## Project Files
 
